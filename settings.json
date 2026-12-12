@@ -1,13 +1,13 @@
 {
   "name": "Mimikyu_Afk",
   "bot-account": {
-    "username": "Mimikyu_Afk",
+    "username": "LK_Sigma_YT",
     "password": "",
     "type": "online"
   },
   "server": {
-    "ip": "Mimikyu.mcsh.gg",
-    "port":,
+    "ip": "bestfriend2.mcsh.gg",
+    "port":25565,
     "version": "26.3"
   },
   "position": {
